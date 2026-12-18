@@ -49,7 +49,7 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 | Contributeur | 💾 Commits | ➕ Lignes Ajoutées | ➖ Lignes Supprimées |
 |:---|:---:|:---:|:---:|
 | **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 441 | +299135 | -75812 |
-| **[@chenetulipe](https://github.com/chenetulipe)** | 428 | +2514723 | -2420473 |
+| **[@chenetulipe](https://github.com/chenetulipe)** | 437 | +2558265 | -2432371 |
 | **[@Garloulou](https://github.com/Garloulou)** | 50 | +769 | -517 |
 | **[@github-actions[bot]](https://github.com/github-actions[bot])** | 50 | +652 | -652 |
 | **[@Bicyclarv](https://github.com/Bicyclarv)** | 46 | +3311 | -3311 |
@@ -78,6 +78,7 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 | **[@Shrenpai](https://github.com/Shrenpai)** | 3 | +123 | -123 |
 | **[@ZeldarioGitHub](https://github.com/ZeldarioGitHub)** | 3 | +53 | -53 |
 | **[@driftbyte4767](https://github.com/driftbyte4767)** | 3 | +284 | -284 |
+| **[@dependabot[bot]](https://github.com/dependabot[bot])** | 3 | +539 | -499 |
 | **[@Diamondssb](https://github.com/Diamondssb)** | 2 | +45 | -45 |
 | **[@Neth6767](https://github.com/Neth6767)** | 2 | +85 | -85 |
 | **[@Sammmu-L](https://github.com/Sammmu-L)** | 2 | +22 | -22 |
@@ -88,7 +89,6 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 | **[@chenetulipe2](https://github.com/chenetulipe2)** | 2 | +6 | -6 |
 | **[@LykeSama](https://github.com/LykeSama)** | 2 | +33 | -33 |
 | **[@zelldinchtsl](https://github.com/zelldinchtsl)** | 2 | +185 | -185 |
-| **[@dependabot[bot]](https://github.com/dependabot[bot])** | 2 | +8 | -8 |
 | **[@RimuruLeThug](https://github.com/RimuruLeThug)** | 2 | +1342 | -1071 |
 | **[@Xeriam](https://github.com/Xeriam)** | 2 | +56 | -56 |
 | **[@Lomac29](https://github.com/Lomac29)** | 1 | +20 | -20 |
@@ -108,7 +108,7 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 ```mermaid
 pie title Top 10 - Commits
     "CodeByHaamza" : 441
-    "chenetulipe" : 428
+    "chenetulipe" : 437
     "Garloulou" : 50
     "github-actions[bot]" : 50
     "Bicyclarv" : 46
@@ -122,7 +122,7 @@ pie title Top 10 - Commits
 #### Lignes Ajoutées
 ```mermaid
 pie title Top 10 - Lignes Ajoutées
-    "chenetulipe" : 2514723
+    "chenetulipe" : 2558265
     "CodeByHaamza" : 299135
     "ArsenetheIV" : 10059
     "Bicyclarv" : 3311
@@ -131,13 +131,13 @@ pie title Top 10 - Lignes Ajoutées
     "Garloulou" : 769
     "Muse-haut" : 666
     "github-actions[bot]" : 652
-    "claude" : 406
+    "dependabot[bot]" : 539
 ```
 
 #### Lignes Supprimées
 ```mermaid
 pie title Top 10 - Lignes Supprimées
-    "chenetulipe" : 2420473
+    "chenetulipe" : 2432371
     "CodeByHaamza" : 75812
     "ArsenetheIV" : 11358
     "Bicyclarv" : 3311
@@ -146,7 +146,7 @@ pie title Top 10 - Lignes Supprimées
     "Muse-haut" : 666
     "github-actions[bot]" : 652
     "Garloulou" : 517
-    "claude" : 406
+    "dependabot[bot]" : 499
 ```
 
 <!-- STATS_END -->
