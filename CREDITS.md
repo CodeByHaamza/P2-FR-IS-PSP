@@ -49,7 +49,7 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 | Contributeur | 💾 Commits | ➕ Lignes Ajoutées | ➖ Lignes Supprimées |
 |:---|:---:|:---:|:---:|
 | **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 441 | +299135 | -75812 |
-| **[@chenetulipe](https://github.com/chenetulipe)** | 437 | +2558265 | -2432371 |
+| **[@chenetulipe](https://github.com/chenetulipe)** | 439 | +2598488 | -2447715 |
 | **[@Garloulou](https://github.com/Garloulou)** | 50 | +769 | -517 |
 | **[@github-actions[bot]](https://github.com/github-actions[bot])** | 50 | +652 | -652 |
 | **[@Bicyclarv](https://github.com/Bicyclarv)** | 46 | +3311 | -3311 |
@@ -108,7 +108,7 @@ Grâce à un robot (GitHub Action) qui tourne toutes les nuits, ce classement et
 ```mermaid
 pie title Top 10 - Commits
     "CodeByHaamza" : 441
-    "chenetulipe" : 437
+    "chenetulipe" : 439
     "Garloulou" : 50
     "github-actions[bot]" : 50
     "Bicyclarv" : 46
@@ -122,7 +122,7 @@ pie title Top 10 - Commits
 #### Lignes Ajoutées
 ```mermaid
 pie title Top 10 - Lignes Ajoutées
-    "chenetulipe" : 2558265
+    "chenetulipe" : 2598488
     "CodeByHaamza" : 299135
     "ArsenetheIV" : 10059
     "Bicyclarv" : 3311
@@ -137,7 +137,7 @@ pie title Top 10 - Lignes Ajoutées
 #### Lignes Supprimées
 ```mermaid
 pie title Top 10 - Lignes Supprimées
-    "chenetulipe" : 2432371
+    "chenetulipe" : 2447715
     "CodeByHaamza" : 75812
     "ArsenetheIV" : 11358
     "Bicyclarv" : 3311
